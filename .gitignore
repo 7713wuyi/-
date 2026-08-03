@@ -1,0 +1,30 @@
+# Word / Office 临时文件（打开文档时产生的锁文件和临时副本）
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+*.tmp
+~*.tmp
+.~lock.*#
+
+# Windows 系统文件
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 备份文件
+*.bak
+*.old
+
+# 编辑器 / IDE 配置
+.vscode/
+.idea/
+*.suo
+*.user
+
+# macOS
+.DS_Store
+
+# 日志
+*.log
